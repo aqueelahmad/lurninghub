@@ -2,6 +2,8 @@
 
 Each text below needs the Owner's approval before it is posted or sent. Native French review required.
 
+Open Owner decision: the "no fees for 6 months" founding-tutor offer (the Critic notes it delays revenue to month 7). Alternative: the first 3 student contacts free. Update both texts once decided.
+
 ## 1. Job post (job boards in Morocco, Algeria, Tunisia, Senegal)
 
 **Titre :** Enseignant(e) de Coran en ligne – familles francophones (France, Belgique, Suisse, Québec)
@@ -18,7 +20,7 @@ LurningHub lance une plateforme de cours de Coran en ligne pour des familles fra
 
 **Ce que nous offrons :** élèves payant en euros, tarifs fixés par vous, aucuns frais pendant 6 mois pour les enseignants fondateurs, horaires flexibles.
 
-**Sélection :** dossier, récitation enregistrée, entretien vidéo en français, extrait de casier judiciaire, deux références.
+**Sélection :** dossier, récitation enregistrée, entretien vidéo en français (avec présentation d'un extrait de casier judiciaire récent, dont nous ne gardons pas de copie), deux références.
 
 **Candidater :** [lien vers le formulaire]
 

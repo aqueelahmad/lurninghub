@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Enseigner le Coran en ligne à des familles francophones – LurningHub</title>
+<meta name="description" content="Vous enseignez le Coran, le tajwid ou l'arabe coranique en français ? Rejoignez les premiers enseignants vérifiés de LurningHub.">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="wrap"><a class="logo" href="./">LurningHub</a></header>
+<main class="wrap">
+  <p class="draft-note">Brouillon – le formulaire n'est pas encore relié à un service d'envoi. Aucune donnée n'est collectée.</p>
+  <h1>Enseignez le Coran en ligne à des familles francophones</h1>
+  <p class="lead">LurningHub met en relation des familles de France, de Belgique, de Suisse et du Québec avec des enseignants de Coran vérifiés. Nous recherchons nos 50 premiers enseignants.</p>
+  <h2>Ce que nous offrons aux premiers enseignants</h2>
+  <ul class="promise">
+    <li>Aucuns frais pendant les 6 premiers mois, et un badge « enseignant fondateur » permanent.</li>
+    <li>Des élèves qui paient en euros ; vous fixez vos tarifs.</li>
+    <li>Un profil vérifié que vous pouvez partager.</li>
+  </ul>
+  <h2>Profil recherché</h2>
+  <ul>
+    <li>Très bonne maîtrise de la récitation et des règles de tajwid.</li>
+    <li>Français courant (oral), pour expliquer aux enfants comme aux adultes.</li>
+    <li>Expérience d'enseignement, idéalement auprès d'enfants.</li>
+    <li>Connexion internet stable et ordinateur ou tablette avec caméra.</li>
+  </ul>
+  <p>Après ce formulaire, nous vous demanderons une récitation enregistrée, un entretien vidéo, un extrait de casier judiciaire et deux références. Ne joignez aucune pièce d'identité à ce formulaire.</p>
+  <!-- TODO (Owner): replace action="#" with the approved form service endpoint. -->
+  <form action="#" method="post">
+    <div><label for="nom">Prénom et nom</label><input id="nom" name="nom" required autocomplete="name"></div>
+    <div><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div><label for="pays">Pays de résidence</label><input id="pays" name="pays" required></div>
+    <div><label for="francais">Niveau de français</label>
+      <select id="francais" name="francais" required><option value="">Choisir…</option><option>Langue maternelle</option><option>Courant</option><option>Intermédiaire</option></select></div>
+    <div><label for="autres">Autres langues parlées</label><input id="autres" name="autres_langues" placeholder="Arabe, anglais…"></div>
+    <fieldset><legend>Matières enseignées</legend>
+      <label class="check"><input type="checkbox" name="matieres" value="lecture"> Lecture (Qaida Nourania)</label>
+      <label class="check"><input type="checkbox" name="matieres" value="tajwid"> Tajwid</label>
+      <label class="check"><input type="checkbox" name="matieres" value="hifz"> Mémorisation (hifz)</label>
+      <label class="check"><input type="checkbox" name="matieres" value="arabe"> Arabe coranique</label>
+      <label class="check"><input type="checkbox" name="matieres" value="etudes"> Études islamiques pour enfants</label>
+    </fieldset>
+    <div><label for="qualifs">Diplômes et formation</label><textarea id="qualifs" name="qualifications" rows="3" required></textarea></div>
+    <div><label for="ijaza">Avez-vous une ijaza ?</label>
+      <select id="ijaza" name="ijaza"><option>Oui</option><option>En cours</option><option>Non</option></select></div>
+    <div><label for="experience">Années d'expérience d'enseignement</label>
+      <select id="experience" name="experience"><option>Moins d'un an</option><option>1 à 3 ans</option><option>3 à 5 ans</option><option>Plus de 5 ans</option></select></div>
+    <div><label for="enfants">Avez-vous déjà enseigné à des enfants ?</label>
+      <select id="enfants" name="enfants"><option>Oui</option><option>Non</option></select></div>
+    <div><label for="dispo">Disponibilités <span class="hint">(jours et heures, heure de Paris)</span></label><textarea id="dispo" name="dispo" rows="2"></textarea></div>
+    <div><label for="source">Comment avez-vous connu LurningHub ? <span class="hint">(facultatif)</span></label><input id="source" name="source"></div>
+    <label class="check"><input type="checkbox" name="consentement" required> J'accepte que LurningHub utilise ces informations uniquement pour étudier ma candidature, comme décrit dans la <a href="confidentialite.html">politique de confidentialité</a>.</label>
+    <div><button class="btn" type="submit" disabled>Envoyer ma candidature</button> <span class="hint">(désactivé tant que la page est un brouillon)</span></div>
+  </form>
+</main>
+<footer class="wrap"><p>&copy; 2026 LurningHub Team · Certains contenus sont préparés avec l'aide de l'IA et vérifiés avant publication.</p></footer>
+</body>
+</html>

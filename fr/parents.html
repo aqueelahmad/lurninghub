@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demande d'enseignant de Coran – LurningHub</title>
+<meta name="description" content="Décrivez votre besoin : lecture du Coran, tajwid, mémorisation ou arabe coranique. Nous vous recontactons dès qu'un enseignant vérifié est disponible.">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="wrap"><a class="logo" href="./">LurningHub</a></header>
+<main class="wrap">
+  <p class="draft-note">Brouillon – le formulaire n'est pas encore relié à un service d'envoi. Aucune donnée n'est collectée.</p>
+  <h1>Trouver un enseignant de Coran</h1>
+  <p class="lead">Quelques questions pour comprendre votre besoin. Nous ne demandons que les informations utiles pour vous proposer un enseignant.</p>
+  <!-- TODO (Owner): replace action="#" with the approved form service endpoint. -->
+  <form action="#" method="post">
+    <div><label for="prenom">Votre prénom</label><input id="prenom" name="prenom" required autocomplete="given-name"></div>
+    <div><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div><label for="pays">Pays de résidence</label>
+      <select id="pays" name="pays" required><option value="">Choisir…</option><option>France</option><option>Belgique</option><option>Suisse</option><option>Canada (Québec)</option><option>Autre</option></select></div>
+    <div><label for="eleve">Pour qui sont les cours ?</label>
+      <select id="eleve" name="eleve" required><option value="">Choisir…</option><option>Un enfant de 5 à 8 ans</option><option>Un enfant de 9 à 12 ans</option><option>Un adolescent (13 à 17 ans)</option><option>Moi-même (adulte)</option><option>Plusieurs enfants</option></select></div>
+    <fieldset><legend>Objectif principal</legend>
+      <label class="check"><input type="radio" name="objectif" value="lecture" required> Apprendre à lire (Qaida Nourania, alphabet)</label>
+      <label class="check"><input type="radio" name="objectif" value="tajwid"> Améliorer la récitation (tajwid)</label>
+      <label class="check"><input type="radio" name="objectif" value="memorisation"> Mémoriser le Coran (hifz)</label>
+      <label class="check"><input type="radio" name="objectif" value="arabe"> Comprendre l'arabe coranique</label>
+    </fieldset>
+    <div><label for="niveau">Niveau actuel</label>
+      <select id="niveau" name="niveau"><option>Débutant complet</option><option>Lit lentement</option><option>Lit couramment</option><option>Je ne sais pas</option></select></div>
+    <div><label for="genre">Préférence pour l'enseignant</label>
+      <select id="genre" name="genre"><option>Une enseignante</option><option>Un enseignant</option><option>Pas de préférence</option></select></div>
+    <div><label for="dispo">Disponibilités <span class="hint">(jours et heures, heure de votre pays)</span></label><textarea id="dispo" name="dispo" rows="2"></textarea></div>
+    <div><label for="frequence">Nombre de cours souhaités par semaine</label>
+      <select id="frequence" name="frequence"><option>1</option><option>2</option><option>3 ou plus</option></select></div>
+    <div><label for="message">Autre chose à nous dire ? <span class="hint">(facultatif)</span></label><textarea id="message" name="message" rows="3"></textarea></div>
+    <label class="check"><input type="checkbox" name="consentement" required> J'accepte que LurningHub utilise ces informations uniquement pour me proposer un enseignant, comme décrit dans la <a href="confidentialite.html">politique de confidentialité</a>.</label>
+    <div><button class="btn" type="submit" disabled>Envoyer ma demande</button> <span class="hint">(désactivé tant que la page est un brouillon)</span></div>
+  </form>
+</main>
+<footer class="wrap"><p>&copy; 2026 LurningHub Team · Certains contenus sont préparés avec l'aide de l'IA et vérifiés avant publication.</p></footer>
+</body>
+</html>

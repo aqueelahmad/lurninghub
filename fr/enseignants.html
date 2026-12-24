@@ -11,7 +11,7 @@
 <body>
 <header class="wrap"><a class="logo" href="./">LurningHub</a></header>
 <main class="wrap">
-  <p class="draft-note">Brouillon – le formulaire n'est pas encore relié à un service d'envoi. Aucune donnée n'est collectée.</p>
+  <p class="draft-note">Brouillon – page non publiée.</p>
   <h1>Enseignez le Coran en ligne à des familles francophones</h1>
   <p class="lead">LurningHub met en relation des familles de France, de Belgique, de Suisse et du Québec avec des enseignants de Coran vérifiés. Nous recherchons nos 50 premiers enseignants.</p>
   <h2>Ce que nous offrons aux premiers enseignants</h2>
@@ -29,101 +29,8 @@
   </ul>
   <p>Si votre candidature est retenue, nous vous demanderons une courte vidéo de démonstration, en une seule prise et sans élève visible ni audible : une leçon de 5 à 10 minutes face à la caméra, suivie de 2 minutes de récitation. Vous l'envoyez par lien privé. Ensuite vient un court entretien vidéo en français, pendant lequel vous montrez votre pièce d'identité et vos diplômes ou votre ijaza (nous notons seulement qu'ils ont été vus et à quelle date). Vous obtenez alors le badge « Enseignant vérifié » (élèves adultes et adolescents de 16 ans et plus).</p>
   <p>Pour enseigner aux enfants de moins de 16 ans, vous présenterez aussi un extrait de casier judiciaire récent pendant l'entretien (nous n'en gardons pas de copie) et deux références : vous obtenez alors le badge « Vérifié pour enseigner aux enfants ». Ne joignez aucune pièce d'identité à ce formulaire.</p>
-  <!-- TODO (Owner): replace action="#" with the approved form service endpoint. -->
-  <form action="#" method="post">
-    <p class="hint">Environ 5 minutes. Presque toutes les questions sont à choix : peu de texte à écrire.</p>
-
-    <fieldset><legend>Vous</legend>
-      <div><label for="nom">Prénom et nom</label><input id="nom" name="nom" required autocomplete="name"></div>
-      <div><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-      <div><label for="vous">Vous êtes</label>
-        <select id="vous" name="genre" required><option value="">Choisir…</option><option>Une enseignante</option><option>Un enseignant</option></select>
-        <span class="hint">Certaines familles demandent une enseignante ou un enseignant.</span></div>
-      <div><label for="pays">Pays de résidence</label>
-        <select id="pays" name="pays" required><option value="">Choisir…</option><option>Maroc</option><option>Algérie</option><option>Tunisie</option><option>Sénégal</option><option>Égypte</option><option>France</option><option>Belgique</option><option>Suisse</option><option>Canada</option><option>Autre</option></select></div>
-    </fieldset>
-
-    <fieldset><legend>Langues</legend>
-      <div><label for="francais">Français</label>
-        <select id="francais" name="francais" required><option value="">Choisir…</option><option>Langue maternelle</option><option>Courant</option><option>Intermédiaire</option></select></div>
-      <label class="check"><input type="checkbox" name="langues" value="arabe"> Arabe</label>
-      <label class="check"><input type="checkbox" name="langues" value="anglais"> Anglais</label>
-      <label class="check"><input type="checkbox" name="langues" value="amazigh"> Amazigh</label>
-      <label class="check"><input type="checkbox" name="langues" value="wolof"> Wolof</label>
-      <label class="check"><input type="checkbox" name="langues" value="turc"> Turc</label>
-      <label class="check"><input type="checkbox" name="langues" value="allemand"> Allemand</label>
-    </fieldset>
-
-    <fieldset><legend>Ce que vous enseignez</legend>
-      <label class="check"><input type="checkbox" name="matieres" value="lecture"> Lecture (Qaida)</label>
-      <label class="check"><input type="checkbox" name="matieres" value="tajwid"> Tajwid</label>
-      <label class="check"><input type="checkbox" name="matieres" value="hifz"> Mémorisation (hifz) et révision</label>
-      <label class="check"><input type="checkbox" name="matieres" value="arabe"> Arabe coranique</label>
-      <label class="check"><input type="checkbox" name="matieres" value="etudes"> Études islamiques pour enfants</label>
-      <div><label for="methode">Méthode de lecture utilisée</label>
-        <select id="methode" name="methode"><option>Qaida Nourania</option><option>Qaida Baghdadia</option><option>Nour al-Bayan</option><option>Autre</option><option>Je n'enseigne pas la lecture</option></select></div>
-    </fieldset>
-
-    <fieldset><legend>Récitation et formation</legend>
-      <div><label for="riwaya">Lecture(s) maîtrisée(s)</label></div>
-      <label class="check"><input type="checkbox" name="riwaya" value="hafs"> Hafs 'an 'Asim</label>
-      <label class="check"><input type="checkbox" name="riwaya" value="warsh"> Warsh 'an Nafi'</label>
-      <label class="check"><input type="checkbox" name="riwaya" value="qalun"> Qalun 'an Nafi'</label>
-      <div><label for="hifz">Part du Coran mémorisée</label>
-        <select id="hifz" name="hifz" required><option value="">Choisir…</option><option>Le Coran entier</option><option>Plus de 15 juz'</option><option>5 à 15 juz'</option><option>Moins de 5 juz'</option></select></div>
-      <div><label for="ijaza">Ijaza</label>
-        <select id="ijaza" name="ijaza" required><option value="">Choisir…</option><option>Oui, avec sanad</option><option>En cours</option><option>Non</option></select></div>
-      <div><label for="formation">Formation principale</label>
-        <select id="formation" name="formation" required><option value="">Choisir…</option><option>Université (études islamiques ou charia)</option><option>Al-Azhar</option><option>Institut ou école coranique (certificat)</option><option>Formation d'imam ou de morchida</option><option>Formation auprès d'un cheikh, sans diplôme</option><option>Autre</option></select></div>
-    </fieldset>
-
-    <fieldset><legend>Expérience</legend>
-      <div><label for="experience">Années d'enseignement</label>
-        <select id="experience" name="experience" required><option value="">Choisir…</option><option>Moins d'un an</option><option>1 à 3 ans</option><option>3 à 5 ans</option><option>Plus de 5 ans</option></select></div>
-      <div><label>Âges déjà enseignés</label></div>
-      <label class="check"><input type="checkbox" name="ages" value="4-7"> 4 à 7 ans</label>
-      <label class="check"><input type="checkbox" name="ages" value="8-12"> 8 à 12 ans</label>
-      <label class="check"><input type="checkbox" name="ages" value="13-17"> 13 à 17 ans</label>
-      <label class="check"><input type="checkbox" name="ages" value="adultes"> Adultes</label>
-      <div><label for="lieu">Où avez-vous enseigné ?</label>
-        <select id="lieu" name="lieu"><option>Mosquée ou école coranique</option><option>Institut ou école</option><option>Cours particuliers en présentiel</option><option>Cours en ligne</option><option>Plusieurs de ces options</option></select></div>
-      <div><label for="enligne">Expérience des cours en ligne</label>
-        <select id="enligne" name="enligne"><option>Oui, régulièrement</option><option>Un peu</option><option>Jamais</option></select></div>
-    </fieldset>
-
-    <fieldset><legend>Organisation</legend>
-      <div><label for="heures">Heures disponibles par semaine</label>
-        <select id="heures" name="heures"><option>Moins de 5 h</option><option>5 à 10 h</option><option>10 à 20 h</option><option>Plus de 20 h</option></select></div>
-      <div><label>Créneaux possibles (heure de Paris)</label></div>
-      <label class="check"><input type="checkbox" name="creneaux" value="matin-semaine"> Matin en semaine</label>
-      <label class="check"><input type="checkbox" name="creneaux" value="apresmidi-semaine"> Après-midi en semaine</label>
-      <label class="check"><input type="checkbox" name="creneaux" value="soir-semaine"> Soir en semaine (17 h – 21 h)</label>
-      <label class="check"><input type="checkbox" name="creneaux" value="weekend"> Week-end</label>
-      <div><label for="tarif">Tarif horaire envisagé</label>
-        <select id="tarif" name="tarif"><option>Moins de 10 €</option><option>10 à 15 €</option><option>15 à 20 €</option><option>Plus de 20 €</option><option>Je ne sais pas encore</option></select></div>
-      <div><label for="materiel">Matériel</label>
-        <select id="materiel" name="materiel"><option>Ordinateur avec caméra et micro</option><option>Tablette</option><option>Téléphone uniquement</option></select></div>
-    </fieldset>
-
-    <fieldset><legend>Vérification</legend>
-      <div><label for="badge">Vous souhaitez enseigner</label>
-        <select id="badge" name="badge" required><option value="">Choisir…</option><option>Aux enfants et aux adultes (badge « Vérifié pour enseigner aux enfants »)</option><option>Aux adultes et adolescents de 16 ans et plus seulement</option></select></div>
-      <div><label for="casier">Pouvez-vous obtenir un extrait de casier judiciaire récent ?</label>
-        <select id="casier" name="casier"><option>Oui, je l'ai déjà</option><option>Oui, je peux le demander</option><option>Non</option></select></div>
-      <div><label for="video">Si votre candidature est retenue, acceptez-vous d'envoyer une vidéo de démonstration sans élève ?</label>
-        <select id="video" name="video" required><option value="">Choisir…</option><option>Oui</option><option>Non</option></select></div>
-      <div><label for="docs">Pouvez-vous montrer une pièce d'identité et vos diplômes ou votre ijaza pendant l'entretien vidéo ?</label>
-        <select id="docs" name="documents" required><option value="">Choisir…</option><option>Oui</option><option>Non</option></select></div>
-      <div><label for="refs">Pouvez-vous fournir deux références (école, mosquée, institut) ?</label>
-        <select id="refs" name="references"><option>Oui</option><option>Une seule</option><option>Non</option></select></div>
-    </fieldset>
-
-    <div><label for="source">Comment avez-vous connu LurningHub ?</label>
-      <select id="source" name="source"><option>Site d'emploi</option><option>Mon institut ou mon école</option><option>Un autre enseignant</option><option>Réseaux sociaux</option><option>Autre</option></select></div>
-    <div><label for="presentation">Présentez-vous en 2 ou 3 phrases <span class="hint">(facultatif)</span></label><textarea id="presentation" name="presentation" rows="2" maxlength="400"></textarea></div>
-    <label class="check"><input type="checkbox" name="consentement" required> J'accepte que LurningHub utilise ces informations uniquement pour étudier ma candidature, comme décrit dans la <a href="confidentialite.html">politique de confidentialité</a>.</label>
-    <div><button class="btn" type="submit" disabled>Envoyer ma candidature</button> <span class="hint">(désactivé tant que la page est un brouillon)</span></div>
-  </form>
+  <p><a class="btn" href="https://tally.so/r/M157kE" target="_blank" rel="noopener">Remplir le formulaire de candidature</a></p>
+  <p class="hint">Le formulaire s'ouvre sur Tally, notre outil de formulaires, et prend environ 5 minutes. Ne joignez aucun document. Vos réponses sont utilisées uniquement pour étudier votre candidature, comme décrit dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 </main>
 <footer class="wrap"><p>&copy; 2026 LurningHub Team · Certains contenus sont préparés avec l'aide de l'IA et vérifiés avant publication.</p></footer>
 </body>

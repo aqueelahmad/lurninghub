@@ -20,7 +20,7 @@ LurningHub lance une plateforme de cours de Coran en ligne pour des familles fra
 
 **Ce que nous offrons :** élèves payant en euros, tarifs fixés par vous, aucuns frais pendant 6 mois pour les enseignants fondateurs, horaires flexibles.
 
-**Sélection :** dossier, récitation enregistrée, entretien vidéo en français. Pour enseigner aux enfants de moins de 16 ans : présentation d'un extrait de casier judiciaire récent pendant l'entretien (nous n'en gardons pas de copie) et deux références.
+**Sélection :** dossier, vidéo de démonstration sans élève (leçon et récitation, envoyée par lien privé), entretien vidéo en français avec présentation d'une pièce d'identité et des diplômes ou de l'ijaza (nous n'en gardons pas de copie). Pour enseigner aux enfants de moins de 16 ans : présentation d'un extrait de casier judiciaire récent pendant l'entretien (nous n'en gardons pas de copie) et deux références.
 
 **Candidater :** [lien vers le formulaire]
 

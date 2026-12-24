@@ -27,7 +27,7 @@
     <li>Expérience d'enseignement, idéalement auprès d'enfants.</li>
     <li>Connexion internet stable et ordinateur ou tablette avec caméra.</li>
   </ul>
-  <p>Après ce formulaire, nous vous demanderons une récitation enregistrée et un court entretien vidéo en français. Vous obtenez alors le badge « Enseignant vérifié » (élèves adultes et adolescents de 16 ans et plus).</p>
+  <p>Si votre candidature est retenue, nous vous demanderons une courte vidéo de démonstration, en une seule prise et sans élève visible ni audible : une leçon de 5 à 10 minutes face à la caméra, suivie de 2 minutes de récitation. Vous l'envoyez par lien privé. Ensuite vient un court entretien vidéo en français, pendant lequel vous montrez votre pièce d'identité et vos diplômes ou votre ijaza (nous notons seulement qu'ils ont été vus et à quelle date). Vous obtenez alors le badge « Enseignant vérifié » (élèves adultes et adolescents de 16 ans et plus).</p>
   <p>Pour enseigner aux enfants de moins de 16 ans, vous présenterez aussi un extrait de casier judiciaire récent pendant l'entretien (nous n'en gardons pas de copie) et deux références : vous obtenez alors le badge « Vérifié pour enseigner aux enfants ». Ne joignez aucune pièce d'identité à ce formulaire.</p>
   <!-- TODO (Owner): replace action="#" with the approved form service endpoint. -->
   <form action="#" method="post">
@@ -110,6 +110,10 @@
         <select id="badge" name="badge" required><option value="">Choisir…</option><option>Aux enfants et aux adultes (badge « Vérifié pour enseigner aux enfants »)</option><option>Aux adultes et adolescents de 16 ans et plus seulement</option></select></div>
       <div><label for="casier">Pouvez-vous obtenir un extrait de casier judiciaire récent ?</label>
         <select id="casier" name="casier"><option>Oui, je l'ai déjà</option><option>Oui, je peux le demander</option><option>Non</option></select></div>
+      <div><label for="video">Si votre candidature est retenue, acceptez-vous d'envoyer une vidéo de démonstration sans élève ?</label>
+        <select id="video" name="video" required><option value="">Choisir…</option><option>Oui</option><option>Non</option></select></div>
+      <div><label for="docs">Pouvez-vous montrer une pièce d'identité et vos diplômes ou votre ijaza pendant l'entretien vidéo ?</label>
+        <select id="docs" name="documents" required><option value="">Choisir…</option><option>Oui</option><option>Non</option></select></div>
       <div><label for="refs">Pouvez-vous fournir deux références (école, mosquée, institut) ?</label>
         <select id="refs" name="references"><option>Oui</option><option>Une seule</option><option>Non</option></select></div>
     </fieldset>
